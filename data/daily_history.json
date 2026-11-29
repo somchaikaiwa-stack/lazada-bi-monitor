@@ -2591,14 +2591,85 @@
   },
   "20261129": {
     "date": "20261129",
-    "recorded_at": "2026-11-29 02:06:49",
-    "final_hour": "2",
-    "is_day_closed": true,
-    "podoh_rate": 0.0,
-    "on_hand": 0,
-    "pod": 0,
-    "sopd": 0,
-    "dvl": 0,
-    "dc_list": []
+    "recorded_at": "2026-11-29 17:57:32",
+    "final_hour": "17",
+    "is_day_closed": false,
+    "podoh_rate": 69.29,
+    "on_hand": 267,
+    "pod": 185,
+    "sopd": 248,
+    "dvl": 228,
+    "dc_list": [
+      {
+        "outlet_code": "PPL",
+        "region_code": "BKKC1",
+        "area_code": "BKKC101",
+        "on_hand": 1,
+        "sopd": 1,
+        "dvl": 1,
+        "pod": 0,
+        "success_rate": 0.0
+      },
+      {
+        "outlet_code": "RCD",
+        "region_code": "BKKC1",
+        "area_code": "BKKC101",
+        "on_hand": 2,
+        "sopd": 2,
+        "dvl": 2,
+        "pod": 2,
+        "success_rate": 100.0
+      },
+      {
+        "outlet_code": "HLP",
+        "region_code": "BKKC1",
+        "area_code": "BKKC101",
+        "on_hand": 1,
+        "sopd": 1,
+        "dvl": 1,
+        "pod": 1,
+        "success_rate": 100.0
+      },
+      {
+        "outlet_code": "HK2",
+        "region_code": "BKKC1",
+        "area_code": "BKKC101",
+        "on_hand": 7,
+        "sopd": 6,
+        "dvl": 6,
+        "pod": 3,
+        "success_rate": 42.86
+      },
+      {
+        "outlet_code": "PY2",
+        "region_code": "BKKC1",
+        "area_code": "BKKC102",
+        "on_hand": 11,
+        "sopd": 6,
+        "dvl": 6,
+        "pod": 3,
+        "success_rate": 27.27
+      },
+      {
+        "outlet_code": "PYR",
+        "region_code": "BKKC1",
+        "area_code": "BKKC102",
+        "on_hand": 17,
+        "sopd": 15,
+        "dvl": 15,
+        "pod": 10,
+        "success_rate": 58.82
+      },
+      {
+        "outlet_code": "RM6",
+        "region_code": "BKKC1",
+        "area_code": "BKKC102",
+        "on_hand": 228,
+        "sopd": 217,
+        "dvl": 197,
+        "pod": 166,
+        "success_rate": 72.81
+      }
+    ]
   }
 }
