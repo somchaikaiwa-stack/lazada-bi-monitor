@@ -2816,5 +2816,17 @@
         "success_rate": 53.06
       }
     ]
+  },
+  "20261207": {
+    "date": "20261207",
+    "recorded_at": "2026-12-07 02:29:43",
+    "final_hour": "2",
+    "is_day_closed": true,
+    "podoh_rate": 0.0,
+    "on_hand": 0,
+    "pod": 0,
+    "sopd": 0,
+    "dvl": 0,
+    "dc_list": []
   }
 }
