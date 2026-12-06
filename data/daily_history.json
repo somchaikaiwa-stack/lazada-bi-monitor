@@ -2746,14 +2746,75 @@
   },
   "20261206": {
     "date": "20261206",
-    "recorded_at": "2026-12-06 02:29:50",
-    "final_hour": "2",
-    "is_day_closed": true,
-    "podoh_rate": 0.0,
-    "on_hand": 0,
-    "pod": 0,
-    "sopd": 0,
-    "dvl": 0,
-    "dc_list": []
+    "recorded_at": "2026-12-06 17:51:01",
+    "final_hour": "17",
+    "is_day_closed": false,
+    "podoh_rate": 41.49,
+    "on_hand": 94,
+    "pod": 39,
+    "sopd": 83,
+    "dvl": 79,
+    "dc_list": [
+      {
+        "outlet_code": "HLP",
+        "region_code": "BKKC1",
+        "area_code": "BKKC101",
+        "on_hand": 4,
+        "sopd": 4,
+        "dvl": 4,
+        "pod": 3,
+        "success_rate": 75.0
+      },
+      {
+        "outlet_code": "PPL",
+        "region_code": "BKKC1",
+        "area_code": "BKKC101",
+        "on_hand": 1,
+        "sopd": 1,
+        "dvl": 1,
+        "pod": 1,
+        "success_rate": 100.0
+      },
+      {
+        "outlet_code": "RCD",
+        "region_code": "BKKC1",
+        "area_code": "BKKC101",
+        "on_hand": 28,
+        "sopd": 27,
+        "dvl": 27,
+        "pod": 2,
+        "success_rate": 7.14
+      },
+      {
+        "outlet_code": "HK2",
+        "region_code": "BKKC1",
+        "area_code": "BKKC101",
+        "on_hand": 3,
+        "sopd": 3,
+        "dvl": 3,
+        "pod": 2,
+        "success_rate": 66.67
+      },
+      {
+        "outlet_code": "PYR",
+        "region_code": "BKKC1",
+        "area_code": "BKKC102",
+        "on_hand": 9,
+        "sopd": 9,
+        "dvl": 9,
+        "pod": 5,
+        "success_rate": 55.56
+      },
+      {
+        "outlet_code": "RM6",
+        "region_code": "BKKC1",
+        "area_code": "BKKC102",
+        "on_hand": 49,
+        "sopd": 39,
+        "dvl": 35,
+        "pod": 26,
+        "success_rate": 53.06
+      }
+    ]
   }
 }
