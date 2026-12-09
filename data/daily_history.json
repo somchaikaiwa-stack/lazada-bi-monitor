@@ -2840,5 +2840,17 @@
     "sopd": 0,
     "dvl": 0,
     "dc_list": []
+  },
+  "20261209": {
+    "date": "20261209",
+    "recorded_at": "2026-12-09 07:18:21",
+    "final_hour": "7",
+    "is_day_closed": true,
+    "podoh_rate": 0.0,
+    "on_hand": 0,
+    "pod": 0,
+    "sopd": 0,
+    "dvl": 0,
+    "dc_list": []
   }
 }
