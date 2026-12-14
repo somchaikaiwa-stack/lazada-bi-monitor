@@ -2951,5 +2951,17 @@
         "success_rate": 0.0
       }
     ]
+  },
+  "20261215": {
+    "date": "20261215",
+    "recorded_at": "2026-12-15 00:58:13",
+    "final_hour": "0",
+    "is_day_closed": true,
+    "podoh_rate": 0.0,
+    "on_hand": 0,
+    "pod": 0,
+    "sopd": 0,
+    "dvl": 0,
+    "dc_list": []
   }
 }
