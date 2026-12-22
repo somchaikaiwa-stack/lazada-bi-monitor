@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-22 02:25:04",
+  "updated_at": "2026-12-22 16:31:10",
   "date_range": "20261222",
   "partition_day1": "20261222",
   "partition_day2": "20261222",
-  "report_time": "[2]",
-  "report_hour": "2",
+  "report_time": "[16]",
+  "report_hour": "16",
   "zone": "BKKC1",
   "summary": {
     "podoh_rate": 0.0,
