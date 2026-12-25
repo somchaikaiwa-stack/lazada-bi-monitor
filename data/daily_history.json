@@ -3477,5 +3477,17 @@
         "success_rate": 97.37
       }
     ]
+  },
+  "20261225": {
+    "date": "20261225",
+    "recorded_at": "2026-12-25 16:28:44",
+    "final_hour": "16",
+    "is_day_closed": true,
+    "podoh_rate": 0.0,
+    "on_hand": 0,
+    "pod": 0,
+    "sopd": 0,
+    "dvl": 0,
+    "dc_list": []
   }
 }
