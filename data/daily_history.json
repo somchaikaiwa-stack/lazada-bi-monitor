@@ -3550,5 +3550,17 @@
         "success_rate": 100.0
       }
     ]
+  },
+  "20261226": {
+    "date": "20261226",
+    "recorded_at": "2026-12-26 16:01:30",
+    "final_hour": "16",
+    "is_day_closed": true,
+    "podoh_rate": 0.0,
+    "on_hand": 0,
+    "pod": 0,
+    "sopd": 0,
+    "dvl": 0,
+    "dc_list": []
   }
 }
