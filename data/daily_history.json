@@ -3553,14 +3553,85 @@
   },
   "20261226": {
     "date": "20261226",
-    "recorded_at": "2026-12-26 16:01:30",
-    "final_hour": "16",
+    "recorded_at": "2026-12-26 22:52:57",
+    "final_hour": "22",
     "is_day_closed": true,
-    "podoh_rate": 0.0,
-    "on_hand": 0,
-    "pod": 0,
-    "sopd": 0,
-    "dvl": 0,
-    "dc_list": []
+    "podoh_rate": 72.09,
+    "on_hand": 129,
+    "pod": 93,
+    "sopd": 129,
+    "dvl": 127,
+    "dc_list": [
+      {
+        "outlet_code": "HK2",
+        "region_code": "BKKC1",
+        "area_code": "BKKC101",
+        "on_hand": 20,
+        "sopd": 20,
+        "dvl": 20,
+        "pod": 18,
+        "success_rate": 90.0
+      },
+      {
+        "outlet_code": "RCD",
+        "region_code": "BKKC1",
+        "area_code": "BKKC101",
+        "on_hand": 5,
+        "sopd": 5,
+        "dvl": 5,
+        "pod": 4,
+        "success_rate": 80.0
+      },
+      {
+        "outlet_code": "PPL",
+        "region_code": "BKKC1",
+        "area_code": "BKKC101",
+        "on_hand": 1,
+        "sopd": 1,
+        "dvl": 1,
+        "pod": 1,
+        "success_rate": 100.0
+      },
+      {
+        "outlet_code": "HLP",
+        "region_code": "BKKC1",
+        "area_code": "BKKC101",
+        "on_hand": 4,
+        "sopd": 4,
+        "dvl": 4,
+        "pod": 4,
+        "success_rate": 100.0
+      },
+      {
+        "outlet_code": "PY2",
+        "region_code": "BKKC1",
+        "area_code": "BKKC102",
+        "on_hand": 6,
+        "sopd": 6,
+        "dvl": 4,
+        "pod": 4,
+        "success_rate": 66.67
+      },
+      {
+        "outlet_code": "RM6",
+        "region_code": "BKKC1",
+        "area_code": "BKKC102",
+        "on_hand": 86,
+        "sopd": 86,
+        "dvl": 86,
+        "pod": 55,
+        "success_rate": 63.95
+      },
+      {
+        "outlet_code": "PYR",
+        "region_code": "BKKC1",
+        "area_code": "BKKC102",
+        "on_hand": 7,
+        "sopd": 7,
+        "dvl": 7,
+        "pod": 7,
+        "success_rate": 100.0
+      }
+    ]
   }
 }
