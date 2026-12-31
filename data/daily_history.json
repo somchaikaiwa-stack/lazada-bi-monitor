@@ -3957,5 +3957,17 @@
         "success_rate": 25.0
       }
     ]
+  },
+  "20270101": {
+    "date": "20270101",
+    "recorded_at": "2027-01-01 01:08:17",
+    "final_hour": "1",
+    "is_day_closed": true,
+    "podoh_rate": 0.0,
+    "on_hand": 0,
+    "pod": 0,
+    "sopd": 0,
+    "dvl": 0,
+    "dc_list": []
   }
 }
